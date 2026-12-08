@@ -3,6 +3,8 @@ import { previewImageWithVisionAgent } from "@/agents/orchestrator";
 import { validateImageUpload } from "@/lib/imageStore";
 import type { ReportType } from "@/lib/types";
 
+export const runtime = "nodejs";
+
 export async function POST(req: Request) {
   try {
     const formData = await req.formData();

@@ -5,6 +5,8 @@ import {
 } from "@/lib/firebase/db";
 import { AuthenticationError, requireFirebaseUser } from "@/lib/firebase/serverAuth";
 
+export const runtime = "nodejs";
+
 export async function GET(request: Request) {
   try {
     const user = await requireFirebaseUser(request);

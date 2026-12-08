@@ -11,6 +11,8 @@ import {
 } from "@/lib/firebase/serverAuth";
 import type { ChallengeAnswer } from "@/lib/types";
 
+export const runtime = "nodejs";
+
 function isChallengeAnswer(value: unknown): value is ChallengeAnswer {
   if (!value || typeof value !== "object") return false;
   const answer = value as Record<string, unknown>;

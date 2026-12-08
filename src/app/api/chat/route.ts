@@ -14,6 +14,8 @@ import {
 } from "@/agents/geminiClient";
 import { getSimpleConversationReply } from "@/lib/chat/simpleReplies";
 
+export const runtime = "nodejs";
+
 const GEMINI_UNAVAILABLE_MESSAGE =
   "I'm temporarily unable to process your request. Please try again in a moment.";
 

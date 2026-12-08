@@ -7,6 +7,8 @@ import {
 import { isDemoPersonaId } from "@/lib/auth/demoUsers";
 import { getOptionalFirebaseUser } from "@/lib/firebase/serverAuth";
 
+export const runtime = "nodejs";
+
 export async function GET(
   req: Request,
   context: { params: Promise<{ id: string }> }

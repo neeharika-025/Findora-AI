@@ -9,6 +9,8 @@ import {
   getOptionalFirebaseUser,
 } from "@/lib/firebase/serverAuth";
 
+export const runtime = "nodejs";
+
 export async function GET() {
   try {
     const [items, matches] = await Promise.all([listItems(), listMatches()]);

@@ -5,6 +5,8 @@ import {
   resolveSafeImagePath,
 } from "@/lib/imageStore";
 
+export const runtime = "nodejs";
+
 export async function GET(
   _req: Request,
   context: { params: Promise<{ filename: string }> }
