@@ -1,0 +1,388 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.brandLogo {
+  display: block;
+  width: 48px;
+  height: 42px;
+  border-radius: 7px;
+  background: #ffffff;
+  object-fit: contain;
+}
+
+.brandSub {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.navGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navLink {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.navLink:hover {
+  background-color: var(--surface-muted);
+  color: var(--text);
+}
+
+.navLinkActive {
+  background-color: var(--primary-soft);
+  color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.personaBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f1f3f9;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+}
+
+.personaLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.personaSelect {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  outline: none;
+}
+
+.bellWrapper {
+  position: relative;
+}
+
+.bellBtn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.bellBtn:hover {
+  background: var(--surface-muted);
+}
+
+.bellBadge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 44px;
+  width: min(330px, calc(100vw - 32px));
+  max-height: 400px;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 10px;
+  z-index: 60;
+}
+
+.dropdownHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 6px 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.emptyNote {
+  padding: 18px 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.noteItem {
+  display: block;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  border-bottom: 1px solid var(--surface-muted);
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.noteItem:hover {
+  background: var(--surface-muted);
+}
+
+.noteUnread {
+  background: var(--primary-soft);
+}
+
+.noteTitle {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.noteMessage {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.googleBtn {
+  padding: 7px 11px;
+  font-size: 12px;
+}
+
+.authErrorBar {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 8px 20px 12px;
+}
+
+.authErrorInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--lost-bg);
+  border: 1px solid var(--lost-border);
+  color: var(--lost-text);
+  font-size: 13px;
+}
+
+.dismissBtn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.signOutBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(26, 33, 56, 0.48);
+  backdrop-filter: blur(5px);
+}
+
+.signOutDialog {
+  position: relative;
+  width: min(100%, 410px);
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: 0 24px 70px rgba(27, 34, 65, 0.24);
+  text-align: center;
+  animation: signOutAppear 0.18s ease-out;
+}
+
+.signOutClose {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.signOutClose:hover:not(:disabled) {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.signOutIcon {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  margin: 3px auto 18px;
+  border-radius: 50%;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.signOutTitle {
+  margin: 0;
+  color: var(--text);
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.signOutDescription {
+  margin: 9px 0 23px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.signOutActions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.cancelSignOut,
+.confirmSignOut {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.confirmSignOut {
+  background: #d84c5b;
+  box-shadow: 0 5px 12px rgba(216, 76, 91, 0.16);
+}
+
+.confirmSignOut:hover:not(:disabled) {
+  background: #bd3948;
+  box-shadow: 0 7px 16px rgba(216, 76, 91, 0.2);
+}
+
+@keyframes signOutAppear {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 420px) {
+  .signOutDialog {
+    padding: 28px 20px 22px;
+  }
+
+  .signOutActions {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand nav actions"
+      ". . profile";
+    gap: 8px 16px;
+    justify-content: initial;
+  }
+
+  .brand {
+    grid-area: brand;
+  }
+
+  .navGroup {
+    grid-area: nav;
+    justify-self: end;
+    white-space: nowrap;
+  }
+
+  .actions {
+    grid-area: actions;
+    min-width: 0;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+  }
+
+  .personaBox {
+    grid-area: profile;
+    justify-self: end;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signOutDialog {
+    animation: none;
+  }
+}
